@@ -1,6 +1,6 @@
 module github.com/Done-0/fuck-u-code
 
-go 1.23
+go 1.25.0
 
 require (
 	github.com/alecthomas/participle/v2 v2.0.0
@@ -16,6 +16,6 @@ require (
 	github.com/spf13/pflag v1.0.5 // indirect
 	github.com/stretchr/testify v1.9.0 // indirect
 	golang.org/x/sys v0.29.0 // indirect
-	golang.org/x/text v0.9.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/sourcemap.v1 v1.0.5 // indirect
 )
